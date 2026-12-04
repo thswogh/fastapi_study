@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 가상환경
+.venv/
+venv/
+
+# 비밀번호 등 환경 설정 (예시는 .env.example 로 제공)
+.env
+
+# 에디터
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
